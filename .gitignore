@@ -128,3 +128,8 @@ compile_commands.json
 via*.json
 /keyboards/**/keymaps/via/*
 /keyboards/**/keymaps/vial/*
+
+bin/
+lib/python3.13/
+lib64
+pyvenv.cfg
